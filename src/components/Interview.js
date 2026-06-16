@@ -1,10 +1,7 @@
 import React , {useState} from 'react';
 //import data 
 import { interviewData } from '../data';
-//import model video 
-import ModalVideo from 'react-modal-video';
-//modal video css 
-import '../modalVideo.scss';
+
 //import motion 
 import { motion } from 'framer-motion';
 //import fade in 
@@ -53,9 +50,34 @@ const Interview = () => {
            </div>
            </motion.div>
            {/*modal video */}
-           <ModalVideo channel='youtube' autoplay isOpen={isOpen} 
-           videoId='_limqYQuNf8' onClose={()=>
-            setIsOpen(false) } />
+           {isOpen && (
+  <div
+    className="fixed inset-0 bg-black/80 flex items-center justify-center z-50"
+    onClick={() => setIsOpen(false)}
+  >
+    <div
+      className="relative w-[90%] max-w-4xl"
+      onClick={(e) => e.stopPropagation()}
+    >
+      <button
+        className="absolute -top-10 right-0 text-white text-3xl"
+        onClick={() => setIsOpen(false)}
+      >
+        ×
+      </button>
+
+      <div className="aspect-video">
+        <iframe
+          className="w-full h-full"
+          src="https://www.youtube.com/embed/_limqYQuNf8?autoplay=1"
+          title="YouTube video"
+          allow="autoplay; encrypted-media"
+          allowFullScreen
+        />
+      </div>
+    </div>
+  </div>
+)}
         </div>
       </div>
     </div>

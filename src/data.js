@@ -10,10 +10,10 @@ import GalleryImg7 from "../src/img/gallery/7.jpg";
 import GalleryImg8 from "../src/img/gallery/8.jpg";
 import QuoteImg from "../src/img/testimonial/quote.svg";
 // import icons
-import { GrFacebookOption, GrTicket } from "react-icons/gr";
+import { GrFacebookOption, GrThreats, GrTicket } from "react-icons/gr";
 import { IoMdArrowForward } from "react-icons/io";
 import { FiSend } from "react-icons/fi";
-import { FaPlay, FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaTiktok } from "react-icons/fa";
+import { FaPlay, FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaTiktok, FaYoutube } from "react-icons/fa";
 import {
   IoLogoInstagram,
   IoLogoPinterest,
@@ -37,11 +37,11 @@ export const navData = {
 };
 
 export const socialData = [
-  { href: "/", icon: <GrFacebookOption /> },
-  { href: "/", icon: <IoLogoInstagram /> },
-  { href: "/", icon: <FaTiktok /> },
+  { href: "https://www.facebook.com/ta.lel.818040", icon: <GrFacebookOption /> },
+  { href: "https://www.instagram.com/inkbytorino/", icon: <IoLogoInstagram /> },
+  { href: "https://www.tiktok.com/@inktorino?lang=fr", icon: <FaTiktok /> },
   { href: "/", icon: <IoLogoTwitter /> },
-  { href: "/", icon: <IoLogoYoutube /> },
+  { href: "/", icon: <FaYoutube /> },
 ];
 
 export const heroData = {
