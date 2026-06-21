@@ -8,7 +8,7 @@ import { fadeIn } from '../variants';
 
 const Contact = () => {
   // destruction contact data 
-  const { title, info , form } =contactData;
+  const { title, info, form } = contactData;
 
   return <section className='section'>
     <div className='container mx-auto'>
@@ -26,18 +26,13 @@ const Contact = () => {
           <div className='flex flex-col xl:flex-row gap-x-5 gap-y-16 xl:gap-y-0'>
             {info.map((item, index)=>{
               //destruction item 
-              const {title , subtitle, address,phone ,email , link} = item;
+              const {title, address, phone, email, link} = item;
 
               return(
                 //item 
                  <div key={index} >
                 {/*title */}
                 <div className='font-primary uppercase font-medium text-xl mb-3'>{title}</div>
-                {/*subtitle */}
-                {/*
-                <div className='mb-6 text-[#333] leading-[187%] tracking-[0.02em]'>
-                  {subtitle}</div> 
-                 */}
                 {/*address & email &  phone  */}
                 <div className=' flex flex-col gap-y-3 mb-8 '>
                   {/*address */}
@@ -56,7 +51,14 @@ const Contact = () => {
                   <div className='font-medium'>{email.address}</div>
                   </div>
                   {/*link */}
-                  <a className='font-medium border-b border-dark pb-[5px] ' href='#'>{link}</a>
+                  
+                    <a className='font-medium border-b border-dark pb-[5px]'
+                    href='https://www.instagram.com/el_torino_/'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                  >
+                    {link}
+                  </a>
                 </div>
 
               </div>

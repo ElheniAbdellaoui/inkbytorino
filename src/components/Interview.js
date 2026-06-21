@@ -69,8 +69,8 @@ const Interview = () => {
       <div className="aspect-video">
         <iframe
           className="w-full h-full"
-          src="https://www.youtube.com/embed/_limqYQuNf8?autoplay=1"
-          title="YouTube video"
+          src="https://www.tiktok.com/@inktorino/video/7572375016688389387?lang=fr&q=inkbytorino&t=1782080037985"
+          title="TikTok video"
           allow="autoplay; encrypted-media"
           allowFullScreen
         />

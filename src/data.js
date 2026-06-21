@@ -10,15 +10,14 @@ import GalleryImg7 from "../src/img/gallery/7.jpg";
 import GalleryImg8 from "../src/img/gallery/8.jpg";
 import QuoteImg from "../src/img/testimonial/quote.svg";
 // import icons
-import { GrFacebookOption, GrThreats, GrTicket } from "react-icons/gr";
+import { GrFacebookOption} from "react-icons/gr";
 import { IoMdArrowForward } from "react-icons/io";
 import { FiSend } from "react-icons/fi";
 import { FaPlay, FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaTiktok, FaYoutube } from "react-icons/fa";
 import {
   IoLogoInstagram,
-  IoLogoPinterest,
   IoLogoTwitter,
-  IoLogoYoutube,
+  
 } from "react-icons/io";
 
 export const headerData = {

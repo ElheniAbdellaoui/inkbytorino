@@ -3,7 +3,7 @@ import { Routes, Route } from "react-router-dom";
 
 // Components
 import Header from "./components/Header";
-import Hero from "./components/Hero";
+
 import About from "./components/About";
 import GallerySection from "./components/GallerySection";
 import Skills from "./components/Skills";

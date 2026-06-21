@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 import { fadeIn } from "../variants";
 const About = () => {
   //destruction about data
-  const { title, subtitle1, subtitle2, btnText, btnIcon } = aboutData;
+  const { title, subtitle1, btnText, btnIcon } = aboutData;
 
   return (
     <section className="lg:py-16 xl:pb-[160px]">
